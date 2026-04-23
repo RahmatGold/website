@@ -1,0 +1,634 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.top{
+    width: 100%;
+    height: 100vh;
+    background: url(images/home-bg.jpg);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.topwrap{
+    height: 300px;
+    width: 500px;
+    background: transparent;
+    
+}
+.topwrap h3{
+    text-align: center;
+    position: relative;
+    color: orange;
+    top: 50px;
+
+}
+.btn_download{
+    height: 45px;
+    width: 180px;
+    float: left;
+    position: relative;
+    top: 110px;
+    left: 58px;
+
+}
+.btn_download button{
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+    border-color: transparent;
+    background: orange;
+    color: white;
+    font-weight: bold;
+    transition: 0.5s;
+
+}
+.btn_download button:hover{
+    background: yellow;
+}
+.btn_learnmore{
+    height: 45px;
+    width: 180px;
+    float: right;
+    position: relative;
+    top: 110px;
+    right: 58px;
+}
+.btn_learnmore button{
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+    border-color: transparent;
+    background: black;
+    color: white;
+    font-weight: bold;
+    transition: 0.5s;
+
+}
+.btn_learnmore button:hover{
+    background: orange;
+}
+.main_txt{
+    width: 500px;
+    height: 80px;
+    margin: auto;
+    position: relative;
+    top: 70px;
+    
+}
+.main_txt h1{
+    height: 100%;
+    width: 100%;
+    color: rgb(85, 85, 85);
+
+}
+.big{
+    text-align: center;
+    font-size: 60px;
+}
+
+
+.about{
+    width: 100%;
+    height: 1100px;
+    background: grey;
+}
+.row1{
+    height: 550px;
+    width: 100%;
+    background: white;
+    margin: auto;
+}
+.row1pic{
+    height: 100%;
+    width: 50%;
+    background: url(images/about-img-1.jpg);
+    background-size: cover;
+    float: left;
+}
+.row1txt{
+    height: 245px;
+    width: 650px;
+    margin: auto;
+    position: relative;
+    top: 80px;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.row1txt h3{
+    font-size: 22px;
+    
+}
+.row1txt h2{
+    color: orange;
+    font-size: 30px;
+}
+.row1txt a{
+    color: #4aa3df;
+    text-decoration: none;
+}
+.row1txt a:hover{
+    color: darkblue;
+    text-decoration: underline;
+}
+.row1txt p{
+    line-height: 1.7; 
+    font-size: 18px;
+}
+
+/*  ROW 2 */
+
+.row2{
+     height: 550px;
+    width: 100%;
+    background: white;
+    margin: auto;
+}
+.row2pic{
+    width: 50%;
+    height: 100%;
+    background: url(images/about-img-2.jpg);
+    background-size: cover;
+    float: right;
+}
+.row2txt{
+    height: 245px;
+    width: 650px;
+    margin: auto;
+    position: relative;
+    top: 80px;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.row2txt h3{
+    font-size: 22px;
+    
+}
+.row2txt h2{
+    color: orange;
+    font-size: 30px;
+}
+.row2txt a{
+    color: #4aa3df;
+    text-decoration: none;
+}
+.row2txt a:hover{
+    color: darkblue;
+    text-decoration: underline;
+}
+.row2txt p{
+    line-height: 1.7; 
+    font-size: 18px;
+}
+.testimonials{
+    width: 100%;
+    height: 600px;
+    background: white;
+
+}
+.testimonials_picture{
+    width: 200px;
+    height: 200px;
+    background: url(images/testimonial-img-1.jpg);
+    background-size: cover;
+    position: relative;
+    top: 100px;
+    margin: auto;
+    border-radius: 50%;
+}
+.testimonial_txt{
+    width: 700px;
+    height: 200px;
+    margin: auto;
+    position: relative;
+    top: 120px;
+    background: transparent;
+}
+.testimonial_txt h1{
+    text-align: center;
+
+}
+.testimonial_txt p{
+    position: relative;
+    top: 10px;
+    text-align: center;
+    font-size: 18px;
+    color: gray;
+    line-height: 28px;
+}
+.btn_wrap{
+    width: 80px;
+    height: 20px;
+    background: transparent;
+    display: flex;
+    margin: auto;
+    position: relative;
+    top: 75px;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-around;
+}
+.dot-btn1 {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: gray;
+    border: none;
+    
+}
+.dot-btn2 {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: gray;
+    border: none;
+    cursor: pointer;
+}
+.dot-btn3 {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: gray;
+    border: none;
+    cursor: pointer;
+}
+.info{
+    width: 100%;
+    height: 400px;
+    position: relative;
+    top: 240px;
+    background: url(images/counter-bg.jpg);
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-evenly;
+}
+.info_1{
+    height: 100px;
+    width: 220px;
+    background: transparent;
+}
+.info_1 h1{
+    color: orange;
+    text-align: center;
+    position: relative;
+    top: 30px;
+}
+.info_1 h3{
+    color: white;
+    text-align: center;
+    position: relative;
+    top: 30px;
+}
+.info_2{
+    height: 100px;
+    width: 220px;
+    background: transparent;
+}
+.info_2 h1{
+    color: orange;
+    text-align: center;
+    position: relative;
+    top: 30px;
+}
+.info_2 h3{
+    color: white;
+    text-align: center;
+    position: relative;
+    top: 30px;
+}
+.info_3{
+    height: 100px;
+    width: 220px;
+    background: transparent;
+}
+.info_3 h1{
+    color: orange;
+    text-align: center;
+    position: relative;
+    top: 30px;
+}
+.info_3 h3{
+    color: white;
+    text-align: center;
+    position: relative;
+    top: 30px;
+}
+.info_4{
+    height: 100px;
+    width: 220px;
+    background: transparent;
+}
+.info_4 h1{
+    color: orange;
+    text-align: center;
+    position: relative;
+    top: 30px;
+}
+.info_4 h3{
+    color: white;
+    text-align: center;
+    position: relative;
+    top: 30px;
+}
+.blog{
+    width: 100%;
+    height: 1600px;
+    background: transparent;
+    margin: auto;
+    position: relative;
+    top: 440px;
+}
+.blog_txt{
+    width: 100%;
+    height: 250px;
+    background: transparent;
+}
+.blog_txt h1{
+    text-align: center;
+    position: relative;
+    top: 150px;
+}
+.blog_txt h3{
+    text-align: center;
+    position: relative;
+    top: 170px;
+    font-size: 26px;
+}
+.blog_wrap1{
+    width: 385px;
+    height: 500px;
+    background: transparent;
+    position: relative;
+    top: 50px;
+    left: 150px;
+    border: 1px solid gray;
+}
+.blog_pic1{
+    width: 335px;
+    height: 240px;
+    background: url(images/blog-img-1.jpg);
+    position: relative;
+    top: 25px;
+    background-size: cover;
+    margin: auto;
+}
+.blog_wrap1 a{
+    text-decoration: none;
+    position: relative;
+    top: 40px;
+    left: 25px;
+    color: black;
+    font-size: 12px;
+}
+.blog_wrap1 h5{
+    position: relative;
+    top: 50px;
+    left: 25px;
+}
+.blog_wrap1 p{
+    position: relative;
+    top: 60px;
+    width: 335px;
+    left: 25px;
+    line-height: 1.6;
+    font-size: 17px;
+}
+
+
+
+
+.blog_wrap2{
+    width: 385px;
+    height: 500px;
+    background: transparent;
+    position: relative;
+    bottom: 450px;
+    right: 150px;
+    float: right;
+    border: 1px solid gray;
+}
+.blog_pic2{
+    width: 335px;
+    height: 240px;
+    background: url(images/blog-img-3.jpg);
+    position: relative;
+    top: 25px;
+    background-size: cover;
+    margin: auto;
+}
+.blog_wrap2 a{
+    text-decoration: none;
+    position: relative;
+    top: 40px;
+    left: 25px;
+    color: black;
+    font-size: 12px;
+}
+.blog_wrap2 h5{
+    position: relative;
+    top: 50px;
+    left: 25px;
+}
+.blog_wrap2 p{
+    position: relative;
+    top: 60px;
+    width: 335px;
+    left: 25px;
+    line-height: 1.6;
+    font-size: 17px;
+}
+
+
+
+
+
+
+.blog_wrap3{
+    width: 365px;
+    height: 500px;
+    background: transparent;
+    position: relative;
+    right: 190px;
+    bottom: 400px;
+    margin: auto;
+    float: right;
+    border: 1px solid gray;
+}
+.blog_pic3{
+    width: 325px;
+    height: 280px;
+    background: url(images/blog-img-2.jpg);
+    position: relative;
+    top: 25px;
+    background-size: cover;
+    margin: auto;
+}
+.blog_wrap3 a{
+    text-decoration: none;
+    position: relative;
+    top: 40px;
+    left: 25px;
+    color: black;
+    font-size: 12px;
+}
+.blog_wrap3 h5{
+    position: relative;
+    top: 50px;
+    left: 25px;
+}
+.blog_wrap3 p{
+    position: relative;
+    top: 60px;
+    width: 335px;
+    left: 25px;
+    line-height: 1.6;
+    font-size: 17px;
+}
+
+
+
+
+
+
+
+
+.blog_wrap4{
+    width: 385px;
+    height: 500px;
+    background: transparent;
+    position: relative;
+    bottom: 450px;
+    right: 230px;
+    top: 100px;
+    float: right;
+    border: 1px solid gray;
+}
+.blog_pic4{
+    width: 335px;
+    height: 240px;
+    background: url(images/blog-img-4.jpg);
+    position: relative;
+    top: 25px;
+    background-size: cover;
+    margin: auto;
+}
+.blog_wrap4 a{
+    text-decoration: none;
+    position: relative;
+    top: 40px;
+    left: 25px;
+    color: black;
+    font-size: 12px;
+}
+.blog_wrap4 h5{
+    position: relative;
+    top: 50px;
+    left: 25px;
+}
+.blog_wrap4 p{
+    position: relative;
+    top: 60px;
+    width: 335px;
+    left: 25px;
+    line-height: 1.6;
+    font-size: 17px;
+}
+
+
+
+
+
+.blog_wrap5{
+    width: 385px;
+    height: 500px;
+    background: transparent;
+    position: relative;
+    right: 150px;
+    bottom: 400px;
+    float: right;
+    border: 1px solid gray;
+}
+.blog_pic5{
+    width: 335px;
+    height: 240px;
+    background: url(images/blog-img-5.jpg);
+    position: relative;
+    top: 25px;
+    background-size: cover;
+    margin: auto;
+}
+.blog_wrap5 a{
+    text-decoration: none;
+    position: relative;
+    top: 40px;
+    left: 25px;
+    color: black;
+    font-size: 12px;
+}
+.blog_wrap5 h5{
+    position: relative;
+    top: 50px;
+    left: 25px;
+}
+.blog_wrap5  p{
+    position: relative;
+    top: 60px;
+    width: 335px;
+    left: 25px;
+    line-height: 1.6;
+    font-size: 17px;
+}
+
+
+
+
+
+.blog_wrap6{
+    width: 365px;
+    height: 500px;
+    background: transparent;
+    position: relative;
+    right: 190px;
+    bottom: 350px;
+    
+    margin: auto;
+    float: right;
+    border: 1px solid gray;
+}
+.blog_pic6{
+    width: 325px;
+    height: 280px;
+    background: url(images/blog-img-6.jpg);
+    position: relative;
+    top: 25px;
+    background-size: cover;
+    margin: auto;
+}
+.blog_wrap6 a{
+    text-decoration: none;
+    position: relative;
+    top: 40px;
+    left: 25px;
+    color: black;
+    font-size: 12px;
+}
+.blog_wrap6 h5{
+    position: relative;
+    top: 50px;
+    left: 25px;
+}
+.blog_wrap6 p{
+    position: relative;
+    top: 60px;
+    width: 335px;
+    left: 25px;
+    line-height: 1.6;
+    font-size: 17px;
+}
